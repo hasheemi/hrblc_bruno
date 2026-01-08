@@ -1,0 +1,22 @@
+meta {
+  name: PLANTNET PREFIX
+  type: http
+  seq: 4
+}
+
+get {
+  url: https://my-api.plantnet.org/v2/species?prefix=Ros&lang=en&api-key=2b10ypqSftjI4UPH36mYlyFe
+  body: none
+  auth: inherit
+}
+
+params:query {
+  prefix: Ros
+  lang: en
+  api-key: 2b10ypqSftjI4UPH36mYlyFe
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

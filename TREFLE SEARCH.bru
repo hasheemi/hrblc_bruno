@@ -1,0 +1,21 @@
+meta {
+  name: TREFLE SEARCH
+  type: http
+  seq: 5
+}
+
+get {
+  url: https://trefle.io/api/v1/plants/search?token=usr-O9eD09A5Cn3-itcTHO0xFPPphoSauZMW3fRUotnSKx4&q=aglonema
+  body: none
+  auth: inherit
+}
+
+params:query {
+  token: usr-O9eD09A5Cn3-itcTHO0xFPPphoSauZMW3fRUotnSKx4
+  q: aglonema
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

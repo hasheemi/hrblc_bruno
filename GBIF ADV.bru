@@ -1,0 +1,22 @@
+meta {
+  name: GBIF ADV
+  type: http
+  seq: 3
+}
+
+get {
+  url: https://api.gbif.org/v1/occurrence/search?speciesKey=8077391&mediaType=StillImage&limit=1
+  body: none
+  auth: inherit
+}
+
+params:query {
+  speciesKey: 8077391
+  mediaType: StillImage
+  limit: 1
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

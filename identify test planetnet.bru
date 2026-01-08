@@ -1,0 +1,21 @@
+meta {
+  name: identify test planetnet
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:4500/identify
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  images: @file(/home/hasheemi/Pictures/lidahahh.jpeg)
+  organs: leaf
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
